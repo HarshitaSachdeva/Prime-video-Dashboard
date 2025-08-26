@@ -1,6 +1,6 @@
 
 # 🎬 Prime Video Analysis Dashboard  
-![Dashboard](https://public.tableau.com/views/primevideo_17413257337560/AMAZONPRIMEVIDEODASHBOARD?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+*VIZZ*: [Prime Video - Tableau Public](https://public.tableau.com/views/primevideo_17413257337560/AMAZONPRIMEVIDEODASHBOARD?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)  
 
 
 ## 📊 Project Overview  
